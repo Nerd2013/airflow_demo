@@ -1,0 +1,46 @@
+# ======================
+# Python
+# ======================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+env/
+
+# ======================
+# Airflow
+# ======================
+airflow/logs/
+airflow/airflow.db
+airflow/*.cfg
+airflow/webserver_config.py
+
+# SQLite (local only)
+*.db
+
+# ======================
+# Docker
+# ======================
+*.log
+docker-compose.override.yml
+
+# ======================
+# VS Code
+# ======================
+.vscode/
+*.code-workspace
+
+# ======================
+# OS files
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# Temporary / runtime
+# ======================
+tmp/
+temp/
